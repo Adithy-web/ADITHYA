@@ -1,0 +1,293 @@
+><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adithya | Cyber Security Analyst</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Inter:wght@300;400;600;800&display=swap');
+
+        :root {
+            --neon-green: #10b981;
+            --dark-bg: #0a0a0c;
+            --card-bg: #16161a;
+        }html
+
+        body {
+            background-color: var(--dark-bg);
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .mono {
+            font-family: 'Fira Code', monospace;
+        }
+
+        .glow {
+            text-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+        }
+
+        .border-glow {
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .border-glow:hover {
+            border-color: var(--neon-green);
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.1);
+        }
+
+        .terminal-header {
+            background: #1e1e26;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+
+        .scanline {
+            width: 100%;
+            height: 2px;
+            background: rgba(16, 185, 129, 0.1);
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 50;
+            pointer-events: none;
+            animation: scan 8s linear infinite;
+        }
+
+        @keyframes scan {
+            0% { top: 0; }
+            100% { top: 100%; }
+        }
+
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="scanline"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-40 bg-opacity-90 bg-[#0a0a0c] backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-emerald-500 font-bold text-xl mono tracking-tighter">
+                <span class="text-gray-500">$</span> adithya.sh <span class="animate-pulse">_</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm mono">
+                <a href="#about" class="hover:text-emerald-500 transition">./about</a>
+                <a href="#skills" class="hover:text-emerald-500 transition">./skills</a>
+                <a href="#experience" class="hover:text-emerald-500 transition">./experience</a>
+                <a href="#contact" class="hover:text-emerald-500 transition text-emerald-500 border border-emerald-500/30 px-3 py-1 rounded">./contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="max-w-4xl w-full">
+            <div class="terminal-header p-2 flex space-x-2">
+                <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+            </div>
+            <div class="bg-[#16161a] p-8 md:p-12 rounded-b-lg border border-gray-800 shadow-2xl">
+                <p class="mono text-emerald-500 mb-4 opacity-80">Welcome to my secure perimeter.</p>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight">
+                    I am <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Adithya.</span>
+                </h1>
+                <h2 class="text-xl md:text-2xl text-gray-400 mono mb-8">
+                    Cyber Security Analyst // Threat Hunter // Digital Forensic Specialist
+                </h2>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-3 rounded-md font-semibold transition flex items-center">
+                        <i class="fas fa-shield-alt mr-2"></i> Hire for Audit
+                    </a>
+                    <a href="#" onclick="copyText('adithya-pgp-key')" class="border border-gray-700 hover:border-emerald-500 px-8 py-3 rounded-md font-semibold transition flex items-center">
+                        <i class="fas fa-key mr-2 text-emerald-500"></i> Get PGP Key
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="fade-in">
+                <h3 class="text-3xl font-bold mb-6 flex items-center">
+                    <span class="text-emerald-500 mr-4 mono">01.</span> Background
+                </h3>
+                <p class="text-gray-400 leading-relaxed mb-6">
+                    Professional security analyst with a focus on identifying vulnerabilities before they become liabilities. I specialize in network security monitoring, incident response, and proactive threat intelligence.
+                </p>
+                <p class="text-gray-400 leading-relaxed">
+                    My approach combines deep technical auditing with a strategic understanding of risk management, ensuring that infrastructure remains resilient against evolving attack vectors.
+                </p>
+            </div>
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-gradient-to-r from-emerald-500 to-cyan-500 rounded-lg blur opacity-25 group-hover:opacity-50 transition"></div>
+                <div class="relative bg-card-bg p-8 rounded-lg border border-gray-800">
+                    <ul class="space-y-4 mono text-sm">
+                        <li class="flex items-center text-emerald-400">
+                            <i class="fas fa-chevron-right mr-3 text-xs"></i> OSCP Certified
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-chevron-right mr-3 text-xs"></i> 24/7 Threat Monitoring
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-chevron-right mr-3 text-xs"></i> SIEM/SOAR Expertise
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-chevron-right mr-3 text-xs"></i> Vulnerability Assessment
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills/Stack -->
+    <section id="skills" class="py-24 bg-[#0d0d11]">
+        <div class="max-w-6xl mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-12 text-center flex justify-center items-center">
+                <span class="text-emerald-500 mr-4 mono">02.</span> Tech Arsenal
+            </h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Skill Card -->
+                <div class="border-glow p-6 rounded-lg bg-card-bg text-center">
+                    <i class="fas fa-network-wired text-3xl text-emerald-500 mb-4"></i>
+                    <h4 class="font-bold">Networking</h4>
+                    <p class="text-xs text-gray-500 mt-2 mono">TCP/IP, DNS, VPN</p>
+                </div>
+                <div class="border-glow p-6 rounded-lg bg-card-bg text-center">
+                    <i class="fas fa-bug text-3xl text-emerald-500 mb-4"></i>
+                    <h4 class="font-bold">Pentesting</h4>
+                    <p class="text-xs text-gray-500 mt-2 mono">Metasploit, BurpSuite</p>
+                </div>
+                <div class="border-glow p-6 rounded-lg bg-card-bg text-center">
+                    <i class="fas fa-terminal text-3xl text-emerald-500 mb-4"></i>
+                    <h4 class="font-bold">Linux/Unix</h4>
+                    <p class="text-xs text-gray-500 mt-2 mono">Kali, Parrot, Arch</p>
+                </div>
+                <div class="border-glow p-6 rounded-lg bg-card-bg text-center">
+                    <i class="fas fa-file-code text-3xl text-emerald-500 mb-4"></i>
+                    <h4 class="font-bold">Scripting</h4>
+                    <p class="text-xs text-gray-500 mt-2 mono">Python, Bash, Go</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="py-24 px-6 max-w-4xl mx-auto">
+        <h3 class="text-3xl font-bold mb-12 flex items-center">
+            <span class="text-emerald-500 mr-4 mono">03.</span> Career History
+        </h3>
+        <div class="space-y-12">
+            <div class="relative pl-8 border-l-2 border-emerald-500/30">
+                <div class="absolute w-4 h-4 bg-emerald-500 rounded-full -left-[9px] top-1 shadow-[0_0_10px_#10b981]"></div>
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="text-xl font-bold">Senior Security Analyst</h4>
+                    <span class="mono text-sm text-emerald-500">2022 — Present</span>
+                </div>
+                <p class="text-emerald-400 text-sm mb-4 font-semibold uppercase tracking-widest">CyberGuard Solutions</p>
+                <ul class="text-gray-400 text-sm space-y-3 list-disc list-inside">
+                    <li>Led a team of analysts to monitor and protect enterprise-scale cloud infrastructure.</li>
+                    <li>Reduced mean-time-to-detection (MTTD) by 40% using automated SIEM workflows.</li>
+                    <li>Conducted weekly penetration testing on production environments.</li>
+                </ul>
+            </div>
+
+            <div class="relative pl-8 border-l-2 border-emerald-500/30">
+                <div class="absolute w-4 h-4 bg-gray-600 rounded-full -left-[9px] top-1"></div>
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="text-xl font-bold">SOC Analyst</h4>
+                    <span class="mono text-sm text-gray-500">2020 — 2022</span>
+                </div>
+                <p class="text-emerald-400 text-sm mb-4 font-semibold uppercase tracking-widest">DataFortress Systems</p>
+                <ul class="text-gray-400 text-sm space-y-3 list-disc list-inside">
+                    <li>Analyzed real-time traffic for indicators of compromise (IoC).</li>
+                    <li>Managed firewall configurations and intrusion detection systems.</li>
+                    <li>Drafted over 100 incident response reports for high-priority alerts.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 text-center max-w-3xl mx-auto">
+        <div class="border border-emerald-500/20 p-12 rounded-2xl bg-gradient-to-b from-[#16161a] to-[#0a0a0c]">
+            <h3 class="text-4xl font-bold mb-6">Initialize Communication</h3>
+            <p class="text-gray-400 mb-10 leading-relaxed">
+                Whether you're looking for a security audit, incident response consultancy, or just want to discuss the latest zero-day exploits, my inbox is open.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6">
+                <a href="mailto:adithya@example.com" class="bg-emerald-600 hover:bg-emerald-500 text-white px-10 py-4 rounded-full font-bold transition-all transform hover:scale-105">
+                    <i class="fas fa-envelope mr-2"></i> Send Secure Mail
+                </a>
+                <div class="flex gap-4">
+                    <a href="#" class="p-4 rounded-full border border-gray-800 hover:border-emerald-500 transition text-xl"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="p-4 rounded-full border border-gray-800 hover:border-emerald-500 transition text-xl"><i class="fab fa-github"></i></a>
+                    <a href="#" class="p-4 rounded-full border border-gray-800 hover:border-emerald-500 transition text-xl"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-gray-900 text-center mono text-xs text-gray-600">
+        <p>Built with <span class="text-emerald-500">Secure Architecture</span> by Adithya &copy; 2024</p>
+        <p class="mt-2 uppercase tracking-tighter">Status: Protected | System: Online</p>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 bg-emerald-600 text-white px-6 py-3 rounded-md shadow-2xl opacity-0 transition-opacity duration-300 pointer-events-none mono text-sm z-50">
+        Text copied to clipboard!
+    </div>
+
+    <script>
+        function copyText(id) {
+            const dummy = document.createElement("input");
+            document.body.appendChild(dummy);
+            dummy.value = "PGP-KEY-7F8E-9A2C-B4D1"; // Example value
+            dummy.select();
+            document.execCommand("copy");
+            document.body.removeChild(dummy);
+
+            const toast = document.getElementById('toast');
+            toast.classList.remove('opacity-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+            }, 3000);
+        }
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = "0";
+            observer.observe(section);
+        });
+    </script>
+</body>
+</
